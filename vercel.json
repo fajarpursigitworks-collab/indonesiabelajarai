@@ -1,0 +1,7 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/opsi-1/:path*", "destination": "/", "permanent": false },
+    { "source": "/opsi-2/:path*", "destination": "/", "permanent": false }
+  ]
+}
